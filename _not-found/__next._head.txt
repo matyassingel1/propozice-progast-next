@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[17740,["/propozice-progast-next/_next/static/chunks/0qi5c2t91v94o.js"],"ViewportBoundary"]
+3:I[17740,["/propozice-progast-next/_next/static/chunks/0qi5c2t91v94o.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PROGAST, spol. s r.o. — koření a aditiva pro masný průmysl"}],["$","meta","1",{"name":"description","content":"PROGAST (IČO 47908882) — Hustopeče. Od 1991 dodavatel koření, směsí a technologických aditiv pro masný průmysl a gastronomii. IFS Food v7, ISO 9001:2016, HACCP. Sklady Modletice u Prahy a Vlčkovce."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"FjZVLlryk8IlECYikQwUu"}
